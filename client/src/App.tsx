@@ -1,7 +1,8 @@
 // src/App.tsx
 import React from "react";
+import HomePage from "./pages/home-page/HomePage";
 const App: React.FC = () => {
-	return <div>Hello Test</div>;
+	return <HomePage />;
 };
 
 export default App;
